@@ -1,7 +1,7 @@
 import os
 
 LINE = (
-    "Per my last email, your 'quick question' at 6:04 p.m. on Friday took "
+    "Per my last email, your 'quick question' at 6:04 p.m. Friday took "
     "four people, two spreadsheets, and the whole weekend you keep calling "
     "a team-building exercise. It was not."
 )
